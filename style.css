@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#main{
+    width: 100vw;
+    height: 100vh;
+    background-color: #8B0000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contain{
+    width: 22%;
+    height: 64%;
+    border: 4px solid white;
+    border-top-left-radius: 33px;
+    border-bottom-right-radius: 33px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.pic{
+    width: 100%;
+    height: 100%;
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIxlXL-AFJJ54lNwwHM8CEt7pPVo0g-UmuYGMEaNb2LA&s=10");
+    background-position: top;
+    background-size: cover;
+    border-top-left-radius: 33px;
+    border-bottom-right-radius: 33px;
+    display: flex;
+
+}
+
+.contain:hover .pic{
+    display: none;
+    border: 3px solid grey;
+}
+
+.contain:hover .txt, .contain:hover .txtTwo{
+    display: flex;
+    border: 4px solid black;
+}
+
+
+
+.txt{
+    width: 100%;
+    height: 50%;
+    background-color: bisque;
+    display: none;
+    border-top-left-radius: 33px;
+    justify-content: center;
+    align-items: center;
+}
+
+h2{
+    width: 100%;
+    text-align: center;
+    font-size: 35px;
+    font-family: fantasy;
+    font-weight: 300;
+}
+
+.txtTwo{
+    width: 100%;
+    height: 50%;
+    background-color: #FFF8DC;
+    border-bottom-right-radius: 33px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
