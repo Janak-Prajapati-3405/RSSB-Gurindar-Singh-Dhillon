@@ -27,6 +27,14 @@
     margin: 0;
 }
 
+
+@media screen and (min-width: 329px) and (max-width: 624px) {
+  .contain {
+    width: 88%;
+    height: 68%;
+  }
+}
+
 .pic{
     width: 100%;
     height: 100%;
